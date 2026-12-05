@@ -1,0 +1,10 @@
+{
+  "Workspace.playsProgramActivitySounds": false,
+  "Workspace.tabStyle": "vertical",
+  "Workspace.terminalCellHeightPercent": 12.0,
+  "Workspace.terminalCopyOnSelect": false,
+  "Workspace.terminalFontName": "JetBrains Mono",
+  "Workspace.terminalFontPointSize": 22.0,
+  "Workspace.terminalOptionKeyBehavior": "leftActsAsAlt",
+  "rex.client.remoteControl": true
+}

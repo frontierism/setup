@@ -1,0 +1,123 @@
+tap "bufbuild/buf"
+tap "pulumi/tap"
+tap "xdevplatform/tap"
+# Static analysis and lint tool, for (ba)sh scripts
+brew "shellcheck"
+# Static checker for GitHub Actions workflow files
+brew "actionlint"
+# Download with resuming and segmented downloading
+brew "aria2"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
+# Compile Cargo project with zig as linker
+brew "cargo-zigbuild"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Select default apps for documents and URL schemes on macOS
+brew "duti"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Enable transparent encryption/decryption of files in a git repo
+brew "git-crypt"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Like cURL, but for gRPC
+brew "grpcurl"
+# Simple terminal UI for git commands
+brew "lazygit"
+# Postgres C API library
+brew "libpq"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Fast, disk space efficient package manager
+brew "pnpm"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Protocol buffers (Google's data interchange format)
+brew "protobuf"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.11"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Sequoia-PGP command-line tool
+brew "sequoia-sq"
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# Tool for managing your YubiKey configuration
+brew "ykman"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
+brew "yq"
+# Fish-like fast/unobtrusive autosuggestions for zsh
+brew "zsh-autosuggestions"
+# Fish shell like syntax highlighting for zsh
+brew "zsh-syntax-highlighting"
+# The best way of working with Protocol Buffers.
+brew "bufbuild/buf/buf", trusted: true
+# Pulumi - Modern Infrastructure as Code. Any cloud, any language
+brew "pulumi/tap/pulumi", trusted: true
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
+# Command-line interface for 1Password
+cask "1password-cli"
+# Desktop client for brain.fm
+cask "brainfm"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Grok Build desktop editor
+cask "grok-build-app"
+# Voice and text chat software
+cask "discord"
+cask "font-jetbrains-mono"
+cask "font-jetbrains-mono-nerd-font"
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Desktop client for GitHub repositories
+cask "github"
+# Web browser
+cask "google-chrome"
+# AI teammates that work across your apps and tools
+cask "grok-bot"
+# App to manage software development and track bugs
+cask "linear"
+# App to write, plan, collaborate, and get organised
+cask "notion"
+# Command-line interface for Notion
+cask "notion-cli"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
+# Instant messaging application focusing on security
+cask "signal"
+# Team communication and collaboration software
+cask "slack"
+# Music streaming service
+cask "spotify"
+# All-in-one live streaming software
+cask "streamlabs"
+# Messaging app with a focus on speed and security
+cask "telegram"
+# Command-line interface for Vercel
+cask "vercel"
+# Native desktop client for WhatsApp
+cask "whatsapp"
+# Auth-enabled curl-like CLI for the X API
+cask "xdevplatform/tap/xurl", trusted: true
